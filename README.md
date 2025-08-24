@@ -34,6 +34,7 @@ Hosting (optional if you hosted): GitHub Pages / Firebase Hosting
 Results / Outcomes:
 
 Website Link: https://quickbite-canteen.netlify.app/
+
 Login Page
 <img width="1911" height="969" alt="image" src="https://github.com/user-attachments/assets/dffa6b24-92f2-4638-8da0-5e61b867ebd9" />
 
